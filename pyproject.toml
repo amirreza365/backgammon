@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "backgammon"
+version = "0.1.0"
+description = "Offline agent-based backgammon game"
+requires-python = ">=3.15"
+dependencies = [
+    "pygame-ce>=2.5.8,<3",
+    "numpy>=2.5,<3",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=9,<10"]
+
+[project.scripts]
+backgammon = "backgammon.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

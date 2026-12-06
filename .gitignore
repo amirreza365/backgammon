@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Local environment and runtime data
+.venv/
+.env
+logs/
+*.log
+saves/
+settings.json
+
+# Trained model artifacts
+models/checkpoints/*
+!models/checkpoints/.gitkeep
+models/pretrained/*
+!models/pretrained/.gitkeep
+!models/pretrained/*.npz
